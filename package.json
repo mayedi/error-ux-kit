@@ -1,0 +1,49 @@
+{
+  "name": "error-ux-kit",
+  "version": "1.0.0",
+  "description": "Map backend API errors to consistent user-facing UX. Validate coverage. Generate reports.",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "bin": {
+    "error-ux-kit": "./dist/cli.cjs"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "examples"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "api-errors",
+    "error-handling",
+    "frontend",
+    "ux",
+    "typescript",
+    "validation",
+    "coverage",
+    "developer-experience"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^25.9.1",
+    "tsup": "^8.5.1",
+    "tsx": "^4.22.3",
+    "typescript": "^6.0.3",
+    "vitest": "^2.1.9"
+  }
+}
